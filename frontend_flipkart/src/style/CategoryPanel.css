@@ -1,0 +1,38 @@
+/* Category panel container */
+.category-panel {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+
+  background-color: #fefefe;
+  padding: 16px 8px;
+
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Category item (anchor) */
+.category-item {
+  text-align: center;
+  cursor: pointer;
+  text-decoration: none;
+  color: #000;
+}
+
+/* Category image */
+.category-item img {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+}
+
+/* Category text */
+.category-item p {
+  margin-top: 8px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Hover effect (Flipkart-like) */
+.category-item:hover p {
+  color: #2874f0;
+}

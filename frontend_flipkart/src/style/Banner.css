@@ -1,0 +1,78 @@
+.fk-banner {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background: #f1f3f6;
+}
+
+/* Track */
+.fk-banner-track {
+  position: relative;
+}
+
+/* Banner Image */
+.fk-banner-img {
+  width: 100%;
+  margin: auto;
+  display: none;
+  object-fit: cover;
+  aspect-ratio: 211 / 35;
+
+  filter: none;
+  opacity: 0;
+
+  transition: filter 0.5s ease-in-out, opacity 0.5s ease-in-out;
+}
+
+/* Active Banner */
+.fk-banner-img.active {
+  display: block;
+  opacity: 1;
+}
+
+/* Arrows */
+.fk-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #ffffff;
+  border: none;
+  font-size: 28px;
+  width: 40px;
+  height: 80px;
+  cursor: pointer;
+  z-index: 5;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.fk-arrow.left {
+  left: 0;
+  border-radius: 0 4px 4px 0;
+}
+
+.fk-arrow.right {
+  right: 0;
+  border-radius: 4px 0 0 4px;
+}
+
+/* Dots */
+.fk-dots {
+  position: absolute;
+  bottom: 10px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  background: #cfd8dc;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.dot.active {
+  background: #2874f0;
+}

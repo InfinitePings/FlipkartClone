@@ -1,0 +1,161 @@
+/* NAVBAR */
+.cart-navbar {
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  background: #2874f0;
+}
+
+.fk-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+
+.cart-nav-left img {
+  width: 80px;
+  cursor: pointer;
+}
+
+.cart-nav-search {
+  flex: 1;
+  margin: 0 20px;
+}
+
+.cart-nav-search input {
+  width: 50%;
+  padding: 10px;
+  border: none;
+  outline: none;
+}
+
+.cart-nav-right {
+  color: #fff;
+  font-weight: 500;
+}
+
+/* PAGE */
+.cart-page {
+  background: #f1f3f6;
+  min-height: 70vh;
+  padding: 20px;
+}
+
+/* EMPTY CART */
+.cart-empty {
+  background: #fff;
+  padding: 40px;
+  text-align: center;
+}
+
+.cart-empty img {
+  width: 300px;
+}
+
+.cart-empty p {
+  color: #878787;
+  font-size: 14px;
+}
+
+.cart-empty button {
+  background: #2874f0;
+  color: #fff;
+  border: none;
+  padding: 10px 30px;
+  cursor: pointer;
+}
+
+/* CONTAINER */
+.cart-container {
+  display: flex;
+  gap: 20px;
+}
+
+/* LEFT */
+.cart-left {
+  width: 66%;
+  background: #fff;
+  padding: 20px;
+}
+
+.cart-address {
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.cart-item {
+  display: flex;
+  gap: 20px;
+  border-bottom: 1px solid #eee;
+  padding: 20px 0;
+}
+
+.cart-item img {
+  width: 120px;
+  height: 180px;
+  object-fit: contain; 
+  background: #fff;
+  border: 1px solid #eee;
+  padding: 5px;
+}
+
+.cart-actions button {
+  margin-right: 10px;
+  background: none;
+  border: none;
+  color: #2874f0;
+  cursor: pointer;
+}
+
+.cart-actions .danger {
+  color: #ff6161;
+}
+
+.place-order {
+  width: 100%;
+  margin-top: 20px;
+  background: #fb641b;
+  color: #fff;
+  border: none;
+  padding: 14px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* RIGHT */
+.cart-right {
+  width: 34%;
+  background: #fff;
+  padding: 20px;
+  height: fit-content;
+}
+
+.cart-right h3 {
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+}
+
+.price-row.total {
+  font-weight: bold;
+}
+
+.green {
+  color: #388e3c;
+}
+
+/* FOOTER */
+.cart-footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 20px;
+  font-size: 12px;
+  background: #fff;
+  color: #555;
+}

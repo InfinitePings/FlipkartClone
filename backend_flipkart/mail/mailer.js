@@ -17,7 +17,7 @@ const sendMail = async (to, subject, htmlContent) => {
     });
   } catch (err) {
     console.error("Nodemailer Error:", err.message);
-    throw err; // 🔥 VERY IMPORTANT
+    throw err;
   }
 };
 

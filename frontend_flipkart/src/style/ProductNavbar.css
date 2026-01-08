@@ -1,0 +1,118 @@
+.fkp-navbar {
+  display: flex;
+  align-items: center;
+  height: 64px;
+  padding: 0 32px;
+  background: #2874f0;
+  box-shadow: 0 1px 1px rgba(0,0,0,0.1);
+}
+
+/* LEFT */
+.fkp-left {
+  min-width: 170px;
+}
+
+.fkp-logo {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+}
+.fkp-seller{
+  color: #555;
+}
+
+.fkp-logo img {
+  width: 140px;
+}
+
+.fkp-plus {
+  font-size: 11px;
+  color: #555;
+}
+
+.fkp-plus span {
+  color: #ffc200;
+  font-weight: 600;
+}
+
+/* SEARCH */
+.fkp-search {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+/* RIGHT */
+.fkp-right {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.fkp-user,
+.fkp-cart,
+.fkp-seller,
+.fkp-menu {
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.fkp-seller {
+  border: none;
+  background: none;
+}
+
+.cart-count {
+  background: #ff6161;
+  color: #fff;
+  border-radius: 50%;
+  padding: 2px 6px;
+  font-size: 10px;
+  margin: 0 4px;
+}
+
+/* SEARCH ICON (MOBILE) */
+.fkp-search-btn {
+  display: none;
+  border: none;
+  background: none;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* =========================
+   RESPONSIVE BEHAVIOR
+========================= */
+
+@media (max-width: 1024px) {
+  .fkp-search {
+    max-width: 420px;
+  }
+}
+
+@media (max-width: 768px) {
+  .fkp-search {
+    display: none;
+    position: absolute;
+    top: 64px;
+    left: 0;
+    width: 100%;
+    padding: 10px;
+    background: #fff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  }
+
+  .fkp-search.show {
+    display: flex;
+    justify-content: center;
+  }
+
+  .fkp-search-btn {
+    display: block;
+  }
+
+  .fkp-seller {
+    display: none;
+  }
+}

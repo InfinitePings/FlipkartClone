@@ -16,6 +16,18 @@ const userSchema = new mongoose.Schema(
     otp: String,
     otpExpire: Date,
     isVerified: { type: Boolean, default: false },
+    cart: [
+      {
+        product: {
+          type: mongoose.Schema.Types.ObjectId,
+          ref: "Product",
+        },
+        quantity: {
+          type: Number,
+          default: 1,
+        },
+      },
+    ],
   },
   { timestamps: true }
 );

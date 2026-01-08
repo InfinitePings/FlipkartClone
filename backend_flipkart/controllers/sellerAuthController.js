@@ -22,18 +22,40 @@ exports.registerSeller = async (req, res) => {
   res.json({ message: "OTP sent to seller", otp });
 };
 
+exports.resendOtp = async (req, res)=>{
+  const {email} = req.body;
+  const otp = Math.floor(100000 + Math.random() * 900000);
+
+  const seller = await Seller.findOne({ email });
+  if (!seller) return res.status(400).json({ message: "Seller dosen't exists" });
+  seller.otp = otp;
+  seller.otpExpire = Date.now() + 10 * 60 * 1000;
+  const updatedSeller = await Seller.findByIdAndUpdate(
+    seller.id,
+    seller,
+    {new: true}
+  )
+
+  return res.json({message: "OTP regenerated successfully: " + otp})
+}
+
 exports.verifySellerOtp = async (req, res) => {
   const { email, otp } = req.body;
 
   const seller = await Seller.findOne({ email });
 
-  if (
-    !seller ||
-    seller.otp !== otp ||
-    seller.otpExpire < Date.now()
-  ) {
+  if (!seller) {
+    return res.status(400).json({ message: "Seller not found" });
+  }
+
+  if (seller.otp !== otp) {
     return res.status(400).json({ message: "Invalid OTP" });
   }
+
+  if (seller.otpExpire < Date.now()) {
+    return res.status(400).json({ message: "OTP expired" });
+  }
+
 
   seller.isVerified = true;
   seller.otp = undefined;
@@ -42,6 +64,7 @@ exports.verifySellerOtp = async (req, res) => {
 
   res.json({ message: "Seller verified successfully" });
 };
+
 
 exports.loginSeller = async (req, res) => {
   const { email, password } = req.body;
